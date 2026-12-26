@@ -74,7 +74,7 @@ export function loadConfig(overrides: Partial<AppConfig> = {}): AppConfig {
     riderOfflineMs: Number(process.env.RIDER_OFFLINE_MS ?? 60_000),
     dispatchRadiusMeters: Number(process.env.DISPATCH_RADIUS_METERS ?? 10_000),
     webhookTimestampToleranceSec: Number(process.env.WEBHOOK_TOLERANCE_SEC ?? 300),
-    dbPath: process.env.DB_PATH ?? './data/tomato.sqlite',
+    dbPath: process.env.DB_PATH ?? (process.env.VERCEL ? '/tmp/tomato.sqlite' : './data/tomato.sqlite'),
     rateLimitEnabled,
     rateLimitWindowMs: Number(process.env.RATE_LIMIT_WINDOW_MS ?? 60_000),
     rateLimitDefaultMax: Number(process.env.RATE_LIMIT_DEFAULT_MAX ?? 600),
