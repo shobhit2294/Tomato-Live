@@ -1,0 +1,13 @@
+{
+  "name": "tomato-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tomato real-time food delivery dispatch, tracking, payments, and AI support platform",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start": "npm --prefix backend run start",
+    "test": "npm --prefix backend test",
+    "simulate": "npm --prefix backend run simulate"
+  }
+}
